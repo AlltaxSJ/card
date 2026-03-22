@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>김다인 — 웹 명함</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+
+  <main class="card" id="card">
+    <div class="card__inner">
+      <header class="card__header">
+        <div class="avatar" role="img" aria-label="캐릭터 프로필 일러스트">
+          <svg class="character" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- hair -->
+            <ellipse cx="100" cy="78" rx="72" ry="64" fill="#2d1f3d"/>
+            <path d="M38 95 Q28 130 45 155 L155 155 Q172 130 162 95" fill="#2d1f3d"/>
+            <!-- face -->
+            <ellipse cx="100" cy="108" rx="58" ry="52" fill="#ffdab8"/>
+            <!-- blush -->
+            <ellipse cx="68" cy="118" rx="10" ry="6" fill="#ff9aa8" opacity="0.45"/>
+            <ellipse cx="132" cy="118" rx="10" ry="6" fill="#ff9aa8" opacity="0.45"/>
+            <!-- eyes -->
+            <ellipse cx="78" cy="100" rx="10" ry="12" fill="#1a1520"/>
+            <ellipse cx="122" cy="100" rx="10" ry="12" fill="#1a1520"/>
+            <circle cx="75" cy="96" r="3" fill="#fff" opacity="0.9"/>
+            <circle cx="119" cy="96" r="3" fill="#fff" opacity="0.9"/>
+            <!-- glasses -->
+            <rect x="52" y="88" width="44" height="28" rx="8" fill="none" stroke="#3d3550" stroke-width="3"/>
+            <rect x="104" y="88" width="44" height="28" rx="8" fill="none" stroke="#3d3550" stroke-width="3"/>
+            <line x1="96" y1="102" x2="104" y2="102" stroke="#3d3550" stroke-width="3" stroke-linecap="round"/>
+            <line x1="48" y1="98" x2="40" y2="94" stroke="#3d3550" stroke-width="3" stroke-linecap="round"/>
+            <line x1="152" y1="98" x2="160" y2="94" stroke="#3d3550" stroke-width="3" stroke-linecap="round"/>
+            <!-- smile -->
+            <path d="M82 132 Q100 148 118 132" fill="none" stroke="#c97b6b" stroke-width="3.5" stroke-linecap="round"/>
+            <!-- body / collar hint -->
+            <path d="M52 168 Q100 188 148 168 L148 220 L52 220 Z" fill="#3b82f6"/>
+            <path d="M70 168 L100 182 L130 168" fill="none" stroke="#1e3a5f" stroke-width="2" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="card__title-block">
+          <p class="eyebrow">Web Business Card</p>
+          <h1 class="name">김다인</h1>
+          <p class="role">바이브코딩 풀스택 개발자</p>
+        </div>
+      </header>
+
+      <p class="tagline">
+        아이디어를 빠르게 구현하고, 사용자 경험까지 챙기는 개발을 합니다.
+      </p>
+
+      <ul class="contacts">
+        <li>
+          <span class="contacts__label">이메일</span>
+          <a class="contacts__value link" href="mailto:dain@sideonai.com" id="emailLink">dain@sideonai.com</a>
+          <button type="button" class="copy-btn" data-copy="dain@sideonai.com" title="이메일 복사">복사</button>
+        </li>
+        <li>
+          <span class="contacts__label">전화</span>
+          <a class="contacts__value link" href="tel:+821000000000">010-0000-0000</a>
+        </li>
+      </ul>
+
+      <div class="social-actions">
+        <a
+          class="btn-youtube"
+          href="https://www.youtube.com/@ai-study"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="btn-youtube__icon" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+          YouTube — @ai-study
+        </a>
+      </div>
+
+      <footer class="card__footer">
+        <span class="hint" id="toast" role="status" aria-live="polite"></span>
+      </footer>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
